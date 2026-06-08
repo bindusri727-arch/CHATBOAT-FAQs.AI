@@ -1,2 +1,21 @@
-# CHATBOAT-FAQs.AI
-An FAQ Chatbot is an Artificial Intelligence (AI) application designed to answer frequently asked questions automatically. It uses Natural Language Processing (NLP) techniques to understand user queries and provide relevant responses based on a predefined set of FAQs or a knowledge base.
+# AI FAQ Chatbot
+
+## Description
+This project is an FAQ Chatbot that answers user questions based on predefined Frequently Asked Questions.
+
+## Features
+- Chat Interface
+- FAQ Matching
+- Instant Responses
+- User-Friendly Design
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## How to Run
+1. Download the project.
+2. Open index.html.
+3. Enter a question.
+4. Receive the matching answer.
